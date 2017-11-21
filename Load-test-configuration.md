@@ -14,5 +14,6 @@ Configuration in this way might be placed in user home folder (in linux or OS X)
 
 ### In case of you din't want to create this folder
 If you just want to try ngload in work you can run it with default settings. Default settings is working automatically if ngload can't pick up your custom properties file.
+
 **Default values:**
 - will be placed here
