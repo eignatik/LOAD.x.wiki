@@ -20,13 +20,13 @@ Properties list:
 * `loadMinutesDuration` - load duration in minutes
 * `loadSecondsDuration` - load duration in seconds
 
-*Important notice: you should set up duration correctly. You can't set 61 seconds if you defined any minutes. The same thin about hours and minutes. If you want to run load test with 70 seconds you can set 1 minute and 10 seconds or set ONLY 70 seconds.*
+*Important notice: you should set up duration correctly. You can't set 61 seconds if you defined any minutes. The same thing about hours and minutes. If you want to run load test with 70 seconds you can set 1 minute and 10 seconds or set ONLY 70 seconds.*
 
 Correct: 12:59:59, 9:45:00
 
 Incorrect: 12:64:00, 10:45:65, 0:23:61, etc
 
-### In case of you din't want to create this folder
+### In case of you don't want to create this folder
 If you just want to try ngload in work you can run it with default settings. Default settings is working automatically if ngload can't pick up your custom properties file.
 
 **Default values:**
