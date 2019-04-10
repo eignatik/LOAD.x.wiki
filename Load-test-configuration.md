@@ -1,3 +1,5 @@
+# TO BE DECOMISSIONED
+
 # Configuration types in Load Test application.
 
 There are two types of configuration. 
